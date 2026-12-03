@@ -1,0 +1,21 @@
+{
+  "include": [
+    "backend/app",
+    "ai_engine",
+    "scripts",
+    "tests"
+  ],
+  "exclude": [
+    "**/__pycache__",
+    "backend/.venv",
+    "frontend/node_modules"
+  ],
+  "extraPaths": [
+    "backend",
+    "."
+  ],
+  "venvPath": "backend",
+  "venv": ".venv",
+  "pythonVersion": "3.13",
+  "reportMissingImports": "warning"
+}
