@@ -4,7 +4,13 @@ CareerPath AI is a full-stack, production-style web application built with **Rea
 
 > **Transparency & Demo Mode Notice:** Seeded market ranges, company benchmarks, sample mentor profiles, and demo job listings are clearly labeled (`seeded_demo`, `estimated`, or `verified_official`). When external LLM API keys (`OPENAI_API_KEY` / `GEMINI_API_KEY`) are not configured, the platform runs deterministically using its local hybrid AI + RAG engine. Match scores are explainable recommendations, not guarantees of employment.
 
----
+## 🌐 Live Demo
+
+- **Frontend:** https://careerpath-ai-frontend-8w8m.onrender.com
+- **Backend API:** https://careerpath-ai-mi6o.onrender.com
+- **API Documentation (Swagger):** https://careerpath-ai-mi6o.onrender.com/docs
+
+**GitHub Repository:** https://github.com/Dinesh-0830/CareerPath-AI
 
 ## Key Features
 
