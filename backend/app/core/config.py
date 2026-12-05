@@ -24,7 +24,7 @@ class Settings(BaseSettings):
     DATABASE_URL: str = f"sqlite:///{(ROOT_DIR / 'careerpath_dev.db').as_posix()}"
 
     FRONTEND_URL: str = "http://localhost:5173"
-    ALLOWED_ORIGINS: str = "http://localhost:5173,http://127.0.0.1:5173,http://localhost:8000,http://127.0.0.1:8000,http://localhost:3000"
+    ALLOWED_ORIGINS: str = "http://localhost:5173,http://127.0.0.1:5173,http://localhost:8000,http://127.0.0.1:8000,http://localhost:3000,https://careerpath-ai-frontend-8w8m.onrender.com"
 
     UPLOAD_DIR: str = str(ROOT_DIR / "backend" / "uploads")
     MAX_RESUME_SIZE_MB: int = 5

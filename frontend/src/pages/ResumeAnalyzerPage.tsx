@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { Download, FileSearch, FileText, Sparkles, Trash2, UploadCloud } from "lucide-react";
-import { apiRequest, getStoredToken } from "@/services/api";
+import { apiRequest, buildApiUrl, getStoredToken } from "@/services/api";
 import { useToast } from "@/contexts/ToastContext";
 import { AppShell } from "@/components/layout/AppShell";
 import { Badge, Button, Card, EmptyState, LoadingState } from "@/components/ui/Common";
@@ -166,7 +166,7 @@ export const ResumeAnalyzerPage: React.FC = () => {
 
   const downloadAuthenticatedFile = async (url: string, filename: string) => {
     const token = getStoredToken();
-    const res = await fetch(url, { headers: token ? { Authorization: `Bearer ${token}` } : {} });
+    const res = await fetch(buildApiUrl(url), { headers: token ? { Authorization: `Bearer ${token}` } : {} });
     if (!res.ok) return showToast("Error", "Could not download PDF.", "error");
     const blob = await res.blob();
     const objUrl = URL.createObjectURL(blob);

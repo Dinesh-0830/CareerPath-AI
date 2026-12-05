@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { Camera, Plus, Save, Trash2, GitCompare } from "lucide-react";
-import { apiRequest } from "@/services/api";
+import { apiRequest, buildApiUrl } from "@/services/api";
 import { useAuth } from "@/contexts/AuthContext";
 import { useToast } from "@/contexts/ToastContext";
 import type { Branch } from "@/types";
@@ -234,7 +234,7 @@ export const ProfilePage: React.FC = () => {
               <div className="relative">
                 {profile?.avatar_url ? (
                   <img
-                    src={profile.avatar_url}
+                    src={buildApiUrl(profile.avatar_url)}
                     alt="Profile avatar"
                     className="w-16 h-16 rounded-2xl object-cover border border-slate-200 dark:border-slate-700"
                   />

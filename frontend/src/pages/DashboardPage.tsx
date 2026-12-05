@@ -11,7 +11,7 @@ import {
   TrendingUp,
 } from "lucide-react";
 import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
-import { apiRequest, getStoredToken } from "@/services/api";
+import { apiRequest, buildApiUrl, getStoredToken } from "@/services/api";
 import { useToast } from "@/contexts/ToastContext";
 import { AppShell } from "@/components/layout/AppShell";
 import { Badge, Button, Card, LoadingState } from "@/components/ui/Common";
@@ -90,7 +90,7 @@ export const DashboardPage: React.FC = () => {
 
   const downloadRoadmapPdf = async () => {
     const token = getStoredToken();
-    const res = await fetch("/api/progress/roadmap-pdf", {
+    const res = await fetch(buildApiUrl("/api/progress/roadmap-pdf"), {
       headers: token ? { Authorization: `Bearer ${token}` } : {},
     });
     if (!res.ok) {
