@@ -1,5 +1,10 @@
 # CareerPath AI — AI-Powered Personalized Career Navigation Platform for All B.Tech Students
 
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![React](https://img.shields.io/badge/React-TypeScript-blue)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-blue) 
+
 CareerPath AI is a full-stack, production-style web application built with **React + TypeScript + Vite + Tailwind CSS + Recharts**, **FastAPI + SQLAlchemy + PostgreSQL**, and a **Hybrid AI/ML Engine (Scikit-learn TF-IDF + Cosine Similarity + KMeans Clustering + Rule Eligibility + Grounded RAG + PyMuPDF)** tailored for every B.Tech engineering branch (`CSE`, `CSE_DS`, `CSE_AIML`, `IT`, `ECE`, `EEE`, `MECH`, `CIVIL`, `CHEM`, `BIOTECH`).
 
 > **Transparency & Demo Mode Notice:** Seeded market ranges, company benchmarks, sample mentor profiles, and demo job listings are clearly labeled (`seeded_demo`, `estimated`, or `verified_official`). When external LLM API keys (`OPENAI_API_KEY` / `GEMINI_API_KEY`) are not configured, the platform runs deterministically using its local hybrid AI + RAG engine. Match scores are explainable recommendations, not guarantees of employment.
